@@ -1,0 +1,17 @@
+{
+  "name": "power-market-news",
+  "version": "1.0.0",
+  "description": "한국 전력시장 뉴스 집계 사이트",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "rss-parser": "^3.13.0",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "node-cron": "^3.0.3"
+  }
+}
